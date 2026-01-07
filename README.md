@@ -1,2 +1,2 @@
 # hardware-scrapper
-Tool to scrap data for products from hardware retailers website
+Tool to scrap products data from hardware retailers website
